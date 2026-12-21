@@ -20,6 +20,6 @@ Reload the browser to pick up changes. Changes to `module.json` need a return to
 
 ## Optional companion
 
-[[Simple Calendar Compatibility]] (`calendry-simple-calendar`) lets modules written for Simple Calendar's API run on Calendry. Install it next to Calendry if you use such modules.
+[[Simple Calendar Compatibility|Calendry-Simple-Calendar-Compatibility]] (`calendry-simple-calendar`) lets modules written for Simple Calendar's API run on Calendry. Install it next to Calendry if you use such modules.
 
-Next: [[Getting Started]]
+Next: [[Getting Started|Calendry-Getting-Started]]

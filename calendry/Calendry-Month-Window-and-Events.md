@@ -7,7 +7,7 @@ Open it by clicking the date on the date bar, or the date bar's calendar button.
 - A month grid with **festival days**, **moon markers** (new and full moons) and your **events**.
 - **Previous month**, **Next month** and **Today** to move around.
 - Click a day to see its details and events. **Jump to this day** (GM) sets world time to that day.
-- The **link** button next to a day copies an `@Date[…]` link for journals. See [[Journal Date Links]].
+- The **link** button next to a day copies an `@Date[…]` link for journals. See [[Journal Date Links|Calendry-Journal-Date-Links]].
 
 ## Events
 
@@ -45,4 +45,4 @@ Players can change and delete only their own events. Their changes are saved by 
 
 When time passes an event with **Announce when it happens**, everyone who can see it gets a notification. If many pass at once, they're summarised ("5 events passed."). Jumps of more than 20,000 days announce nothing.
 
-Events for the day also appear on the [[New-Day Card]].
+Events for the day also appear on the [[New-Day Card|Calendry-New-Day-Card]].

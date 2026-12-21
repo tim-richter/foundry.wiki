@@ -15,7 +15,7 @@ Calendry adds two enrichers that work in any journal, item description or chat m
 - With `{…}` it shows your text. Without it, it shows the date itself.
 - Add a time after a space: `18:30`.
 
-**Month numbers** count by position in the calendar's month list from 1, **festival months included**, exactly as numbered in the [[Calendar Editor]]. In Harptos, for example, Midwinter is month 2, so Alturiak is month 3.
+**Month numbers** count by position in the calendar's month list from 1, **festival months included**, exactly as numbered in the [[Calendar Editor|Calendry-Calendar-Editor]]. In Harptos, for example, Midwinter is month 2, so Alturiak is month 3.
 
 You don't have to work this out: in the month window, the **link** button next to a day copies its `@Date[…]` for you.
 

@@ -16,13 +16,13 @@ The chosen calendar is invalid or missing (for example a deleted file or a disab
 It's off after every login, it pauses while the game is paused, and it only runs on the active GM's client. `game.modules.get("calendry").api.realtimeStatus()` says why.
 
 **Players can't add events or move the time.**
-A GM must be connected: players' changes are saved by the GM's client. Also check **Players can add events** and **Who may change the time** in [[Settings]].
+A GM must be connected: players' changes are saved by the GM's client. Also check **Players can add events** and **Who may change the time** in [[Settings|Calendry-Settings]].
 
 **My events disappeared.**
 Events belong to the calendar they were made on, so switching calendars hides them. Switch back to see them. Also check the **Calendry Events** journal entry still exists; don't delete it.
 
 **An `@Date` link points at the wrong month.**
-Month numbers count festival months too. Use the link button next to a day in the month window to copy the right one. See [[Journal Date Links]].
+Month numbers count festival months too. Use the link button next to a day in the month window to copy the right one. See [[Journal Date Links|Calendry-Journal-Date-Links]].
 
 **Scene darkness doesn't change.**
 Tick **Follow the time of day** in the scene's Environment tab, make sure **Lock darkness** is off, and that a GM is connected.

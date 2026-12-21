@@ -9,9 +9,9 @@ A small bar you can drag anywhere. It shows:
 - up to **three moon phases** (the month window lists them all)
 - a small **sky arc**: the sun crosses it by day, the first moon (in its current phase) by night, with dawn and dusk colours
 
-Hover the bar for the time of day (Dawn, Morning, Midday, Afternoon, Dusk, Evening, Night) and a countdown to sunrise or sunset. Sunrise and sunset come from the calendar's seasons (see [[Calendar Editor#seasons]]).
+Hover the bar for the time of day (Dawn, Morning, Midday, Afternoon, Dusk, Evening, Night) and a countdown to sunrise or sunset. Sunrise and sunset come from the calendar's seasons (see [[Calendar Editor|Calendry-Calendar-Editor#seasons]]).
 
-Click the date, or the calendar button, to open the [[Month Window and Events|month window]].
+Click the date, or the calendar button, to open the [[month window|Calendry-Month-Window-and-Events]].
 
 ### Showing and hiding it
 
@@ -20,7 +20,7 @@ Click the date, or the calendar button, to open the [[Month Window and Events|mo
 - **Show moons** and **Show the sky** can be turned off per device.
 - The GM can hide it from all players with the world setting **Show the date bar to players**.
 
-All of these are on the [[Settings]] page.
+All of these are on the [[Settings|Calendry-Settings]] page.
 
 ## Time controls (GM)
 

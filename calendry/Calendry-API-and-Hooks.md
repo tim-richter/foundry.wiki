@@ -29,7 +29,7 @@ await api.advance(8, "hour");     // GM
 
 ## Date formats
 
-Format strings use Simple Calendar's tokens: `YYYY`, `MMMM`, `DO`, `dddd`, `HH`, `h`, `A`, and `[literal text]`. Each calendar can set its own date and time format and year prefix or postfix in the [[Calendar Editor]].
+Format strings use Simple Calendar's tokens: `YYYY`, `MMMM`, `DO`, `dddd`, `HH`, `h`, `A`, and `[literal text]`. Each calendar can set its own date and time format and year prefix or postfix in the [[Calendar Editor|Calendry-Calendar-Editor]].
 
 ## Hooks
 

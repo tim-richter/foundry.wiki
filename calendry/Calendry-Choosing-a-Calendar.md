@@ -19,7 +19,7 @@ Your world time does not change. The same number of seconds is read under the ne
 
 These follow published or wiki sources. Each calendar's description says what is approximated or unknown.
 
-Built-in calendars can't be edited directly. Press **Copy into a new calendar** to make an editable copy, then change it in the [[Calendar Editor]].
+Built-in calendars can't be edited directly. Press **Copy into a new calendar** to make an editable copy, then change it in the [[Calendar Editor|Calendry-Calendar-Editor]].
 
 ## Other sources
 
@@ -30,4 +30,4 @@ The Calendars window marks where each calendar comes from:
 - **File:** a `.json` in `Data/calendry/`
 - **Module:** registered by another module
 
-See [[Sharing and Adding Calendars]].
+See [[Sharing and Adding Calendars|Calendry-Sharing-and-Adding-Calendars]].

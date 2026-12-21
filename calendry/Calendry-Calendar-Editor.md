@@ -14,7 +14,7 @@ In the **Calendars** window:
 ## Tabs
 
 ### General
-Name, description and the length of a day: **hours per day**, **minutes per hour**, **seconds per minute**. World time counts seconds, so changing these changes how many seconds a day has. Each calendar can also set its own date format, time format and year prefix or postfix (format tokens are listed on [[API and Hooks#date-formats]]).
+Name, description and the length of a day: **hours per day**, **minutes per hour**, **seconds per minute**. World time counts seconds, so changing these changes how many seconds a day has. Each calendar can also set its own date format, time format and year prefix or postfix (format tokens are listed on [[API and Hooks|Calendry-API-and-Hooks#date-formats]]).
 
 ### Months
 Months in order: name, short name, days, and **leap days** (days the month has in a leap year; leave empty for the same as normal). Tick **Festival** for days that sit between months, like Midwinter.
@@ -30,7 +30,7 @@ Name and the months a season runs between. Seasons may wrap the end of the year.
 
 - Each value holds in the middle of its season, and the days in between blend smoothly, so days lengthen and shorten a little each day.
 - Blank means a quarter and three quarters of the day.
-- The sky arc, the [[New-Day Card]] and [[Scene Darkness]] use them.
+- The sky arc, the [[New-Day Card|Calendry-New-Day-Card]] and [[Scene Darkness|Calendry-Scene-Darkness]] use them.
 
 ### Moons
 Name, **cycle** in days (may be fractional, like 29.53), **offset** (days from the start of day 0 to a new moon) and colour. Add as many as you like.

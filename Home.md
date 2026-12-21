@@ -1,35 +1,9 @@
-# Calendry
+# Foundry plugins
 
-Calendry adds custom calendars to **Foundry VTT v14**, built on the core calendar. It gives you a calendar editor, a date bar with a small sky, a month window with events, moons, festival days, real-time advancement, journal date links, a chat card for each new day, and scene darkness that follows the time of day.
+User guides for the Foundry VTT modules in [this repository](https://github.com/tim-richter/foundry).
 
-World time (in seconds) stays the source of truth. If you switch calendars, the same moment is read under different rules. The moment itself doesn't change.
-
-> **Requires Foundry v14** (verified on 14.371). It will not load on v13.
-
-## Start here
-
-1. [[Installation]]
-2. [[Getting Started]]: pick a calendar and set the date in five minutes
-
-## For players and GMs at the table
-
-- [[Date Bar and Time Controls]]
-- [[Month Window and Events]]
-- [[Journal Date Links]]: `@Date[…]` and `@Now`
-- [[New-Day Card]]
-
-## For the GM setting up a world
-
-- [[Choosing a Calendar]]: the eight built-in calendars
-- [[Calendar Editor]]: build your own
-- [[Scene Darkness]]: lighting follows the time of day
-- [[Combat Time]]
-- [[Settings]]
-
-## For module authors and tinkerers
-
-- [[Sharing and Adding Calendars]]
-- [[Importing from Simple Calendar]]
-- [[Simple Calendar Compatibility]]
-- [[API and Hooks]]
-- [[Troubleshooting]]
+| Plugin | What it does | Guide |
+|---|---|---|
+| **Calendry** | Custom calendars: editor, date bar, month window, events, moons, real-time, scene darkness | [[Calendry]] |
+| **Jukebox** | Synced music, atmosphere and soundboard channels | [README](https://github.com/tim-richter/foundry/tree/master/modules/jukebox) |
+| **Shopkeep** | GM-built dnd5e shops with personal and group carts | [README](https://github.com/tim-richter/foundry/blob/master/README.md#shopkeep) |

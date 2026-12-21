@@ -8,7 +8,7 @@ A GM's first five minutes with Calendry.
 2. Press the check mark (**Use this calendar**) next to the calendar you want, for example *Calendar of Harptos*.
 3. Foundry asks to reload. Accept.
 
-Gregorian is the default. See [[Choosing a Calendar]] for the eight built-in calendars.
+Gregorian is the default. See [[Choosing a Calendar|Calendry-Choosing-a-Calendar]] for the eight built-in calendars.
 
 > Pick your calendar before the campaign starts. Switching later re-reads the same world time under the new rules, so today's date will jump to a different one.
 
@@ -22,15 +22,15 @@ Gregorian is the default. See [[Choosing a Calendar]] for the eight built-in cal
 
 - Use the step buttons on the date bar (±10 minutes up to ±1 day), or a custom step.
 - Or start **Run time in real time** at 1×, 10×, 1 min/sec, 10 min/sec or 1 hour/sec. It runs only while the game is unpaused, and it is off after every login.
-- Or set **Seconds per combat round** so combat advances the clock ([[Combat Time]]).
+- Or set **Seconds per combat round** so combat advances the clock ([[Combat Time|Calendry-Combat-Time]]).
 
 ## 4. Add an event
 
-Click the date on the date bar (or its calendar button) to open the [[Month Window and Events|month window]]. Click a day, then **Add event**.
+Click the date on the date bar (or its calendar button) to open the [[month window|Calendry-Month-Window-and-Events]]. Click a day, then **Add event**.
 
 ## 5. Optional extras
 
-- Make scenes darken at night: [[Scene Darkness]]
-- Put dates in journals: [[Journal Date Links]]
-- Post a chat card each morning: [[New-Day Card]]
-- Let players move the clock or add events: [[Settings]]
+- Make scenes darken at night: [[Scene Darkness|Calendry-Scene-Darkness]]
+- Put dates in journals: [[Journal Date Links|Calendry-Journal-Date-Links]]
+- Post a chat card each morning: [[New-Day Card|Calendry-New-Day-Card]]
+- Let players move the clock or add events: [[Settings|Calendry-Settings]]

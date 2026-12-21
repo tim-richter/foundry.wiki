@@ -18,8 +18,8 @@ Months, weekdays, the leap rule, the clock, date formats, year prefix and postfi
 
 Seasons are rounded to whole months, and moon phases are approximate. Rest days, year names, notes and the current date aren't carried over. Each of these is listed as a warning in the console.
 
-The result opens in the [[Calendar Editor]] so you can check it before saving.
+The result opens in the [[Calendar Editor|Calendry-Calendar-Editor]] so you can check it before saving.
 
 > Simple Calendar documents no export file, so this reads its calendar data shape. It hasn't been tried against a real export yet. Please report anything that comes out wrong.
 
-To keep modules that call Simple Calendar's API working, see [[Simple Calendar Compatibility]].
+To keep modules that call Simple Calendar's API working, see [[Simple Calendar Compatibility|Calendry-Simple-Calendar-Compatibility]].

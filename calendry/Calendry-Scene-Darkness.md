@@ -15,7 +15,7 @@ Calendry can keep a scene's darkness in step with the time of day. It's off unle
 - Lights with a darkness range (lanterns, streetlights) switch on at dusk and off at dawn by themselves.
 - Scenes with **Lock darkness** are never touched.
 
-Dawn and dusk come from the calendar's season sunrise and sunset (see [[Calendar Editor#seasons]]).
+Dawn and dusk come from the calendar's season sunrise and sunset (see [[Calendar Editor|Calendry-Calendar-Editor#seasons]]).
 
 ## Details
 
